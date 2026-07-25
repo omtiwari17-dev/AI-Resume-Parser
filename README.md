@@ -59,8 +59,10 @@ LOWEST CANDIDATE
 
 Heath Maverick Adams - 40%
 
-📸 Screenshot
-![Resume Parser Output](assets/results.png)
+## 📸 Screenshot
+
+<img src="assets/results.png" width="700">
+
 
 
 🎯 Future Improvements
