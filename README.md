@@ -48,7 +48,8 @@ cd AI-Resume-Parser
 pip install -r requirements.txt
 python main.py
 
-Example Output
+## 📊 Example Output
+
 TOP CANDIDATES
 
 Debajyoti Debnath - 82%
@@ -70,3 +71,5 @@ Resume upload feature
 Database integration
 Better ATS scoring
 Deployment using cloud platforms
+
+
