@@ -62,7 +62,7 @@ Heath Maverick Adams - 40%
 
 ## 📸 Screenshot
 
-<img src="https://github.com/omtiwari17-dev/AI-Resume-Parser/blob/main/assets/results.png" width="700">
+![Resume Parser Output](https://raw.githubusercontent.com/omtiwari17-dev/AI-Resume-Parser/main/assets/results.png)
 
 
 🎯 Future Improvements
