@@ -1,5 +1,11 @@
 # AI Resume Parser & Candidate Ranking System
 
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![AI](https://img.shields.io/badge/AI-Resume%20Parser-green)
+![NLP](https://img.shields.io/badge/NLP-Machine%20Learning-orange)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
+
 An AI-powered resume screening system that analyzes resumes and ranks candidates based on job requirements.
 
 ## 🚀 Features
