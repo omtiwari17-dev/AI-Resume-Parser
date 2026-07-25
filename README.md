@@ -45,7 +45,8 @@ Clone the repository:
 ```bash
 git clone https://github.com/omtiwari17-dev/AI-Resume-Parser.git
 cd AI-Resume-Parser
-pip install -r requirements.txt
+uv sync
+
 python main.py
 
 ## 📊 Example Output
